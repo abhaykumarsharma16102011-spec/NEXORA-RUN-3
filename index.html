@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#07111f">
+  <title>NEXORA RUN - 3D Adventure</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+  <div id="game-container"></div>
+
+  <div id="hud">
+    <div class="stat">SCORE <span id="score">0</span></div>
+    <div class="stat">COINS <span id="coins">0</span></div>
+    <div class="stat">BEST <span id="best">0</span></div>
+  </div>
+
+  <div id="menu" class="screen">
+    <div class="logo">NEXORA <span>RUN</span></div>
+    <p class="tagline">3D ENDLESS ADVENTURE</p>
+    <div class="menu-card">
+      <h2 id="menu-title">READY TO RUN?</h2>
+      <p id="menu-description">Run • Jump • Collect • Survive</p>
+      <button id="start-btn">START GAME</button>
+    </div>
+    <p class="small">YOUR WORLD. YOUR ADVENTURE.</p>
+  </div>
+
+  <div id="pause-screen" class="screen hidden">
+    <h1>PAUSED</h1>
+    <button id="resume-btn">RESUME</button>
+    <button id="restart-btn">RESTART</button>
+  </div>
+
+  <button id="pause-btn" aria-label="Pause">Ⅱ</button>
+
+  <div id="controls">
+    <button id="left-btn" aria-label="Left">◀</button>
+    <button id="jump-btn" aria-label="Jump">⬆</button>
+    <button id="right-btn" aria-label="Right">▶</button>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
