@@ -1,0 +1,10 @@
+{
+  "name": "NEXORA RUN",
+  "short_name": "NEXORA",
+  "description": "3D Endless Running Adventure",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07111f",
+  "theme_color": "#07111f"
+}
